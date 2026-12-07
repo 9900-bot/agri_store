@@ -1,0 +1,29 @@
+[
+  {
+    "width": 1440,
+    "documentWidth": 1440,
+    "broken": [],
+    "selected": "Paddy / Rice",
+    "cropRows": 1,
+    "cropCardWidth": 160,
+    "errors": []
+  },
+  {
+    "width": 679,
+    "documentWidth": 679,
+    "broken": [],
+    "selected": "Paddy / Rice",
+    "cropRows": 1,
+    "cropCardWidth": 73,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "broken": [],
+    "selected": "Paddy / Rice",
+    "cropRows": 1,
+    "cropCardWidth": 108,
+    "errors": []
+  }
+]
